@@ -1,4 +1,5 @@
 #include "who_logged.h"
+#include "WorldSession.h"
 
 void WhoLoggedAnnounce::OnPlayerLogin(Player* player)
 {
